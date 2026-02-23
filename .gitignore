@@ -1,0 +1,8 @@
+shared/*
+db/*
+output/*
+temp/*
+oil:/*
+*.log
+*.tmp
+.cph/
